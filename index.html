@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StreetBite</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="phone">
+
+<!-- ENTRY -->
+<div id="entry" class="screen active">
+  <h1 class="title">🍴StreetBite🍴</h1>
+  <input id="name" placeholder="Your Name">
+  <button onclick="go('role')">Continue</button>
+</div>
+
+<!-- ROLE -->
+<div id="role" class="screen">
+  <h2>Who are you?</h2>
+  <button onclick="go('pref')">I am User</button>
+  <button onclick="go('vendor')">I am Vendor</button>
+</div>
+
+<!-- PREFERENCE -->
+<div id="pref" class="screen">
+  <h2>What are you craving? 😋</h2>
+  <button onclick="setPref('spicy')">🌶 Spicy</button>
+  <button onclick="setPref('cheesy')">🧀 Cheesy</button>
+  <button onclick="setPref('sweet')">🍩 Sweet</button>
+</div>
+
+<!-- USER HOME -->
+<div id="user" class="screen">
+
+<div class="meme-box">
+  <span id="meme">Mood: Pani Puri > Problems 😭🔥</span>
+</div>
+
+<div class="tabs">
+  <button onclick="showFood()">Street Food</button>
+  <button onclick="showGrocery()">Groceries</button>
+  <button onclick="showTrending()">Trending 🔥</button>
+</div>
+
+<div id="food" class="list"></div>
+
+<div class="bottom-nav">
+  <button onclick="showFood()">🏠</button>
+  <button onclick="go('orders')">📦</button>
+  <button onclick="go('entry')">👤</button>
+</div>
+
+</div>
+
+<!-- CHAT -->
+<div id="chat" class="screen">
+<h2>Group Chat 💬</h2>
+<div class="chat-box">
+<p>👤 A: 5 mins away</p>
+<p>👤 B: Wearing blue</p>
+<p>👤 C: Save momos 😭</p>
+</div>
+<button onclick="go('payment')">Pay & Confirm</button>
+<button onclick="go('user')">⬅ Back</button>
+</div>
+
+<!-- PAYMENT -->
+<div id="payment" class="screen">
+<h2>UPI Payment 💸</h2>
+<p>Vendor: Rajesh Chaat</p>
+<p>Amount: ₹50</p>
+<button onclick="go('status')">Pay Now</button>
+</div>
+
+<!-- STATUS -->
+<div id="status" class="screen">
+<h2>Order Status 🍽</h2>
+<p>✔ Order Received</p>
+<p>👨‍🍳 Preparing</p>
+<p>🛎 Ready in 8 mins</p>
+<button onclick="go('user')">Done</button>
+</div>
+
+<!-- ORDERS -->
+<div id="orders" class="screen">
+<h2>Your Orders 📦</h2>
+<p>🟢 Momos — Preparing</p>
+<p>🟡 Chaat — Accepted</p>
+<button onclick="go('user')">⬅ Back</button>
+</div>
+
+<!-- VENDOR -->
+<div id="vendor" class="screen">
+<h2>Vendor Dashboard</h2>
+<input placeholder="Stall Name">
+<input placeholder="Food Type">
+<input placeholder="Location Today">
+<input placeholder="Available Time">
+<p>Pre-Orders Today: 18</p>
+<button onclick="getAI()">🤖 AI Location Suggestion</button>
+<button onclick="alert('Please update today’s stall location 📍')">🔔 Reminder</button>
+<button onclick="go('entry')">⬅ Exit</button>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
